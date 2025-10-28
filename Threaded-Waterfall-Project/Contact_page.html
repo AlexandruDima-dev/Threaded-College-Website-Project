@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Threaded</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+    body { font-family: 'Inter', sans-serif; background-color: #f7f7f7; }
+    .active { background-color: #1f2937; color: white; }
+  </style>
+</head>
+<body class="text-gray-800">
+
+  <header class="bg-white shadow-md">
+    <div class="max-w-7xl mx-auto p-4 flex flex-col md:flex-row items-start md:items-center justify-between">
+      <div class="flex items-center text-xl font-bold text-gray-700 mb-4 md:mb-0 uppercase tracking-wider">
+        Threaded
+      </div>
+
+      <nav class="flex flex-wrap gap-2">
+        <a href="Home_Page.html" class="px-5 py-2 bg-gray-700 text-white font-medium rounded-md shadow hover:bg-gray-900 transition">Home</a>
+        <a href="Blog_page.html" class="px-5 py-2 bg-gray-700 text-white font-medium rounded-md shadow hover:bg-gray-900 transition">Blogs</a>
+        <a href="collections_page.html" class="px-5 py-2 bg-gray-700 text-white font-medium rounded-md shadow hover:bg-gray-900 transition">Our Collections</a>
+        <a href="About_Us_Page.html" class="px-5 py-2 bg-gray-700 text-white font-medium rounded-md shadow hover:bg-gray-900 transition">About Us</a>
+        <a href="Contact_page.html" class="px-5 py-2 bg-gray-700 text-white font-medium rounded-md shadow active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto p-8">
+    <h1 class="text-3xl font-bold text-gray-800 mb-6">Contact Us</h1>
+    <p class="text-gray-600 mb-6">We’d love to hear from you! Fill out the form below or email us directly.</p>
+
+    <form class="bg-white p-6 rounded-lg shadow-md max-w-lg mx-auto">
+      <div class="mb-4">
+        <label class="block text-gray-700 font-medium mb-2">Name</label>
+        <input type="text" class="w-full border border-gray-300 rounded-md px-3 py-2 focus:ring-2 focus:ring-gray-600 focus:outline-none">
+      </div>
+      <div class="mb-4">
+        <label class="block text-gray-700 font-medium mb-2">Email</label>
+        <input type="email" class="w-full border border-gray-300 rounded-md px-3 py-2 focus:ring-2 focus:ring-gray-600 focus:outline-none">
+      </div>
+      <div class="mb-4">
+        <label class="block text-gray-700 font-medium mb-2">Message</label>
+        <textarea class="w-full border border-gray-300 rounded-md px-3 py-2 focus:ring-2 focus:ring-gray-600 focus:outline-none" rows="4"></textarea>
+      </div>
+      <button type="submit" class="w-full bg-gray-700 text-white py-2 rounded-md font-medium hover:bg-gray-900 transition">Send Message</button>
+    </form>
+  </main>
+
+  <footer class="mt-12 py-6 text-center text-xs text-gray-500 border-t border-gray-200 bg-white">
+    © 2025 Threaded. All rights reserved.
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Collections | Threaded</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+    body { font-family: 'Inter', sans-serif; background-color: #f7f7f7; }
+    .active { background-color: #1f2937; color: white; }
+  </style>
+</head>
+<body class="text-gray-800">
+
+  <!-- Header -->
+  <header class="bg-white shadow-md">
+    <div class="max-w-7xl mx-auto p-4 flex flex-col md:flex-row items-start md:items-center justify-between">
+      <div class="flex items-center text-xl font-bold text-gray-700 mb-4 md:mb-0 uppercase tracking-wider">
+        Threaded
+      </div>
+
+      <nav class="flex flex-wrap gap-2">
+        <a href="Home_Page.html" class="px-5 py-2 bg-gray-700 text-white font-medium rounded-md shadow hover:bg-gray-900 transition">Home</a>
+        <a href="Blog_page.html" class="px-5 py-2 bg-gray-700 text-white font-medium rounded-md shadow hover:bg-gray-900 transition">Blogs</a>
+        <a href="collections_page.html" class="px-5 py-2 bg-gray-700 text-white font-medium rounded-md shadow active">Our Collections</a>
+        <a href="About_Us_Page.html" class="px-5 py-2 bg-gray-700 text-white font-medium rounded-md shadow hover:bg-gray-900 transition">About Us</a>
+        <a href="Contact_page.html" class="px-5 py-2 bg-gray-700 text-white font-medium rounded-md shadow hover:bg-gray-900 transition">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Collections Section -->
+  <main class="max-w-7xl mx-auto p-8">
+    <h1 class="text-3xl font-bold text-gray-800 mb-6 text-center">Our Collections</h1>
+    <p class="text-gray-600 mb-10 text-center max-w-2xl mx-auto">
+      Discover our curated range of streetwear pieces that combine comfort, craftsmanship, and creativity.
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <!-- Product 1 -->
+      <div class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition">
+        <img src="beach-outfits-for-men.png" 
+             alt="Urban Essentials" 
+             class="w-full h-56 object-cover rounded-md mb-4">
+        <h2 class="font-semibold text-lg text-gray-800 mb-2">Summer Collection</h2>
+        <p class="text-sm text-gray-600 mb-3">Everyday streetwear that defines effortless cool and comfort.</p>
+        <div class="flex items-center justify-between">
+          <span class="text-lg font-bold text-gray-900">$79.00</span>
+          <button class="bg-gray-700 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-gray-900 transition">Add to Cart</button>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition">
+        <img src="paul_smith_bomber_zip_thru_1-870x1110.jpg" 
+             alt="Night Pulse" 
+             class="w-full h-56 object-cover rounded-md mb-4">
+        <h2 class="font-semibold text-lg text-gray-800 mb-2">Night Pulse Bomber Jacket</h2>
+        <p class="text-sm text-gray-600 mb-3">Sleek, bold jacket built for after-dark city vibes.</p>
+        <div class="flex items-center justify-between">
+          <span class="text-lg font-bold text-gray-900">$149.99</span>
+          <button class="bg-gray-700 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-gray-900 transition">Add to Cart</button>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition">
+        <img src="w1500_q80.jpg" 
+             alt="Retro Revival" 
+             class="w-full h-56 object-cover rounded-md mb-4">
+        <h2 class="font-semibold text-lg text-gray-800 mb-2">Retro Revival Sneakers</h2>
+        <p class="text-sm text-gray-600 mb-3">Classic design reimagined with modern street-inspired materials.</p>
+        <div class="flex items-center justify-between">
+          <span class="text-lg font-bold text-gray-900">$119.00</span>
+          <button class="bg-gray-700 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-gray-900 transition">Add to Cart</button>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition">
+        <img src="tee.jpg" 
+             alt="Minimal Tee" 
+             class="w-full h-56 object-cover rounded-md mb-4">
+        <h2 class="font-semibold text-lg text-gray-800 mb-2">Minimal Streetwear Tee</h2>
+        <p class="text-sm text-gray-600 mb-3">A soft cotton T-shirt that combines simplicity with a strong urban aesthetic.</p>
+        <div class="flex items-center justify-between">
+          <span class="text-lg font-bold text-gray-900">$45.00</span>
+          <button class="bg-gray-700 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-gray-900 transition">Add to Cart</button>
+        </div>
+      </div>
+
+      <!-- Product 5 -->
+      <div class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition">
+        <img src="pants.webp" 
+             alt="Tech Cargo Pants" 
+             class="w-full h-56 object-cover rounded-md mb-4">
+        <h2 class="font-semibold text-lg text-gray-800 mb-2">Tech Cargo Pants</h2>
+        <p class="text-sm text-gray-600 mb-3">Durable cargo pants with a relaxed fit, designed for style and function.</p>
+        <div class="flex items-center justify-between">
+          <span class="text-lg font-bold text-gray-900">$99.00</span>
+          <button class="bg-gray-700 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-gray-900 transition">Add to Cart</button>
+        </div>
+      </div>
+
+      <!-- Product 6 -->
+      <div class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition">
+        <img src="RICKHA.jpg" 
+             alt="Layered Overshirt" 
+             class="w-full h-56 object-cover rounded-md mb-4">
+        <h2 class="font-semibold text-lg text-gray-800 mb-2">Layered Overshirt</h2>
+        <p class="text-sm text-gray-600 mb-3">A modern overshirt designed for layering — perfect for any streetwear look.</p>
+        <div class="flex items-center justify-between">
+          <span class="text-lg font-bold text-gray-900">$110.00</span>
+          <button class="bg-gray-700 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-gray-900 transition">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="mt-12 py-6 text-center text-xs text-gray-500 border-t border-gray-200 bg-white">
+    © 2025 Threaded. All rights reserved.
+  </footer>
+
+</body>
+</html>
